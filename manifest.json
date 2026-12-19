@@ -1,0 +1,22 @@
+{
+  "name": "竹北托運排班",
+  "short_name": "托運排班",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#eef2ec",
+  "theme_color": "#eef2ec",
+  "icons": [
+    {
+      "src": "icon512.png?v=1.0.1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon180.png?v=1.0.1",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
